@@ -9,25 +9,25 @@
   --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 
-  --color-bg: #10120e;
-  --color-surface: #191c15;
-  --color-surface-2: #22271c;
-  --color-surface-3: #2c3326;
-  --color-fg: #e8e6d4;
-  --color-muted: #b4b59f;
-  --color-faint: #8d8f7c;
-  --color-primary: #d6ee6a;
-  --color-primary-ink: #17200a;
-  --color-copper: #e3a45a;
-  --color-danger: #f07167;
-  --color-border: #3a4032;
-  --color-paper: #f3f1e4;
-  --color-ink: #171910;
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-2: #f5f8f8;
+  --color-surface-3: #eaf0f0;
+  --color-fg: #202528;
+  --color-muted: #566367;
+  --color-faint: #6f7c80;
+  --color-primary: #00b4a6;
+  --color-primary-ink: #202528;
+  --color-copper: #b5522f;
+  --color-danger: #b5522f;
+  --color-border: #aeb7ba;
+  --color-paper: #ffffff;
+  --color-ink: #202528;
 }
 
 @layer base {
   html {
-    color-scheme: dark;
+    color-scheme: light;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }

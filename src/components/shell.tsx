@@ -76,7 +76,7 @@ export function Shell({ children }: { children: ReactNode }) {
             if (ok) setPin("");
           }}
         >
-          <p className="font-mono text-xs text-copper">ARMA LineOS</p>
+          <BrandLockup />
           <h1 className="mt-1 text-2xl font-semibold">Station locked</h1>
           <p className="mt-2 text-sm text-muted">
             {plant.line.plant}. Enter a station code to resume the shift.
@@ -107,10 +107,9 @@ export function Shell({ children }: { children: ReactNode }) {
       <div className="flex min-h-screen">
         <aside className="no-print sticky top-0 hidden h-screen w-60 shrink-0 flex-col border-r border-border bg-surface md:flex">
           <div className="flex items-center gap-3 px-4 py-4">
-            <Mark />
-            <div>
-              <p className="text-sm font-semibold tracking-wide">ARMA</p>
-              <p className="font-mono text-xs text-muted">LineOS</p>
+            <Mark className="size-9 shrink-0" />
+            <div className="min-w-0">
+              <p className="truncate text-sm font-semibold tracking-[0.12em]">ARMA SYNTARA</p>
             </div>
           </div>
           <nav className="flex flex-1 flex-col gap-1 px-2">
@@ -138,11 +137,12 @@ export function Shell({ children }: { children: ReactNode }) {
           <p className="px-4 py-4 text-xs text-faint">Read-only to the PLCs. Safety stays in the machine program.</p>
         </aside>
         <div className="flex min-w-0 flex-1 flex-col">
-          <header className="no-print sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-border bg-bg/95 px-4 backdrop-blur md:px-6">
-            <div className="md:hidden">
-              <Mark />
+          <header className="no-print sticky top-0 z-30 flex h-14 items-center gap-2 border-b border-border bg-bg/95 px-3 backdrop-blur sm:gap-3 sm:px-4 md:px-6">
+            <div className="flex shrink-0 items-center gap-2 md:hidden">
+              <Mark className="size-8" />
+              <span className="whitespace-nowrap text-xs font-semibold tracking-[0.1em]">ARMA SYNTARA</span>
             </div>
-            <div className="min-w-0">
+            <div className="hidden min-w-0 sm:block">
               <p className="truncate text-sm font-medium">{plant.line.lineName}</p>
               <p className="truncate text-xs text-muted">{plant.line.plant}</p>
             </div>
@@ -243,13 +243,17 @@ export function Shell({ children }: { children: ReactNode }) {
   );
 }
 
-function Mark() {
+function BrandLockup() {
   return (
-    <span className="grid size-8 grid-cols-2 gap-0.5" aria-hidden>
-      <span className="bg-primary" />
-      <span className="bg-primary" />
-      <span className="bg-copper" />
-      <span className="bg-surface-3" />
-    </span>
+    <div className="flex items-center gap-3">
+      <Mark className="size-9 shrink-0" />
+      <div>
+        <p className="text-sm font-semibold tracking-[0.12em]">ARMA SYNTARA</p>
+      </div>
+    </div>
   );
+}
+
+function Mark({ className }: { className: string }) {
+  return <img className={`${className} object-contain`} src="/__grok/icon-180.png" alt="" aria-hidden="true" />;
 }
