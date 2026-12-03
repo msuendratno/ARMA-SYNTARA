@@ -255,11 +255,5 @@ function BrandLockup() {
 }
 
 function Mark({ className }: { className: string }) {
-  return (
-    <svg className={className} viewBox="0 0 40 40" fill="none" aria-hidden="true">
-      <path d="M20 4.5 4.5 35h8.2L20 20.6 27.3 35h8.2L20 4.5Z" fill="var(--color-primary)" />
-      <path d="M15.5 25h9l-4.5-8.8-4.5 8.8Z" fill="var(--color-surface)" />
-      <path d="M8 32.5h24" stroke="var(--color-copper)" strokeWidth="3" strokeLinecap="square" />
-    </svg>
-  );
+  return <img className={`${className} object-contain`} src="/__grok/icon-180.png" alt="" aria-hidden="true" />;
 }
