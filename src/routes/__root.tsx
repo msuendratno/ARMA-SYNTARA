@@ -9,9 +9,9 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "ARMA LineOS" },
-      { name: "theme-color", content: "#10120e" },
-      { name: "description", content: "ARMA LineOS — industrial OEE and production monitoring for bottling lines." },
+      { title: "ARMA SYNTARA" },
+      { name: "theme-color", content: "#FFFFFF" },
+      { name: "description", content: "ARMA SYNTARA — industrial OEE and production monitoring for bottling lines." },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
